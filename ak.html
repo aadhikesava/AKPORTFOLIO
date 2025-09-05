@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            @apply bg-gray-900 text-gray-200;
+        }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-gray-900 bg-opacity-80 backdrop-blur-sm shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            
+            <a href="#" class="text-2xl font-bold text-teal-400">Aadhikesava B</a>
+            
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-gray-300 hover:text-teal-400 transition-colors duration-300">About</a>
+                <a href="#projects" class="text-gray-300 hover:text-teal-400 transition-colors duration-300">Projects</a>
+                <a href="#skills" class="text-gray-300 hover:text-teal-400 transition-colors duration-300">Skills</a>
+                <a href="#contact" class="text-gray-300 hover:text-teal-400 transition-colors duration-300">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow pt-20">
+        <!-- Hero Section -->
+        <section class="container mx-auto px-6 py-12 md:py-24 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-4 leading-tight">
+                Hello, I'm <span class="text-teal-400">Aadhikesava B</span>.
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-8">
+                I am a passionate Web Developer with expertise in HTML and CSS. I build cool things for the web.
+            </p>
+            <a href="#projects" class="inline-block bg-teal-500 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:bg-teal-600 transition-colors duration-300 transform hover:scale-105">
+                View My Work
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container mx-auto px-6 py-12 md:py-20">
+            <div class="flex flex-col md:flex-row items-center md:items-start space-y-8 md:space-y-0 md:space-x-12">
+                <div class="flex-shrink-0">
+                    <!-- Placeholder image for your photo -->
+                    <img src="WhatsApp Image 2025-09-02 at 20.05.39_ecd7550c.jpg" alt="Aadhikesava" class="rounded-full border-4 border-gray-700 w-48 h-48 md:w-64 md:h-64 object-cover shadow-xl">
+                </div>
+                <div class="md:w-2/3 text-center md:text-left">
+                    <h2 class="text-3xl font-bold text-white mb-4">About Me</h2>
+                    <p class="text-gray-400 leading-relaxed mb-4">
+                        Hello! My name is Aadhikesava B, and I am a Information Technology based in Trichirapalli. I have a strong passion for technology and a knack for problem-solving. Over the past 2 years., I have honed my skills in web development, particularly in HTML and CSS. I enjoy creating visually appealing and user-friendly websites that provide a seamless experience for users.
+                    </p>
+                    <p class="text-gray-400 leading-relaxed">
+                        I am always eager to learn and take on new challenges. When I'm not coding, you can find me UI/UX Design. I believe in the power of collaboration and am always open to connecting with new people.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="container mx-auto px-6 py-12 md:py-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-8">My Skills</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                <!-- Skill Card 1 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg text-center transform hover:scale-105 transition-transform duration-300">
+                    <span class="text-4xl mb-2">💻</span>
+                    <h3 class="text-xl font-semibold text-white">Web Development</h3>
+                    <p class="text-sm text-gray-400">HTML, CSS, JavaScript</p>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg text-center transform hover:scale-105 transition-transform duration-300">
+                    <span class="text-4xl mb-2">⚛</span>
+                    <h3 class="text-xl font-semibold text-white">React</h3>
+                    <p class="text-sm text-gray-400">Modern JavaScript library</p>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg text-center transform hover:scale-105 transition-transform duration-300">
+                    <span class="text-4xl mb-2">🎨</span>
+                    <h3 class="text-xl font-semibold text-white">UI/UX Design</h3>
+                    <p class="text-sm text-gray-400">Figma, Sketch</p>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-lg text-center transform hover:scale-105 transition-transform duration-300">
+                    <span class="text-4xl mb-2">🖥</span>
+                    <h3 class="text-xl font-semibold text-white">Back-end</h3>
+                    <p class="text-sm text-gray-400">Node.js, Python</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="container mx-auto px-6 py-12 md:py-20">
+            <h2 class="text-3xl font-bold text-white text-center mb-8">Featured Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-gray-800 rounded-xl shadow-lg p-6 transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-teal-400 mb-2">Break Failure prevention - 4 Weelers</h3>
+                    <p class="text-gray-400 mb-4">
+                       This project focuses on road safety by preventing collisions with an AI-powered braking system. Using an Arduino Nano and an ultrasonic sensor, the system detects obstacles in real time and automatically applies brakes to avoid accidents. It ensures faster response than human reflexes, reducing the chances of road mishaps.
+                    </p>
+                    <a href="#" class="text-teal-400 hover:text-teal-300 font-medium">
+                        Learn More &rarr;
+                    </a>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="bg-gray-800 rounded-xl shadow-lg p-6 transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-teal-400 mb-2">Surplus Food Management</h3>
+                    <p class="text-gray-400 mb-4">
+                       The Surplus Food Management project was designed on Figma with the aim of reducing food wastage and serving people in need. The core idea of the app is to collect surplus food from hotels and restaurants and distribute it to roadside and underprivileged individuals. Through this platform, hotel owners can easily share details of leftover food, while collection teams can track and manage the distribution process in real time. The project’s main motive is to ensure that no food goes to waste and no person goes hungry, creating a sustainable and impactful solution that bridges the gap between surplus and scarcity.
+                    </p>
+                    <a href="#" class="text-teal-400 hover:text-teal-300 font-medium">
+                        Learn More &rarr;
+                    </a>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="bg-gray-800 rounded-xl shadow-lg p-6 transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-teal-400 mb-2">Zen Nova Solutions</h3>
+                    <p class="text-gray-400 mb-4">
+                        A final project description to round out your portfolio. What's something you're proud of?
+                    </p>
+                    <a href="#" class="text-teal-400 hover:text-teal-300 font-medium">
+                        Learn More &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container mx-auto px-6 py-12 md:py-20 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">Get in Touch</h2>
+            <p class="text-gray-400 max-w-2xl mx-auto mb-8">
+                I am currently open to new opportunities. Feel free to reach out to me via email or connect with me on social media.
+            </p>
+            <div class="flex justify-center space-x-6">
+                <a href="mailto:youremail@example.com" class="bg-gray-800 p-4 rounded-full text-white hover:text-teal-400 transition-colors duration-300" aria-label="Email">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M2.003 5.884L10 10.963l7.997-5.079A.5.5 0 0017.5 5H2.5a.5.5 0 00-.497.884z" clip-rule="evenodd" fill-rule="evenodd"></path>
+                        <path d="M2 7.788v8.624l8 4.788 8-4.788V7.788L10 12.592 2 7.788z" clip-rule="evenodd" fill-rule="evenodd"></path>
+                    </svg>
+                </a>
+                <a href="#" class="bg-gray-800 p-4 rounded-full text-white hover:text-teal-400 transition-colors duration-300" aria-label="LinkedIn">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20.447 20.457h-3.324v-8.83a2.035 2.035 0 00-2.035-2.035c-.946 0-1.713.673-1.956 1.583h-.024v-1.344h-3.212v8.83h-3.326v-10.825h3.326v1.442h.024c.45-.697 1.258-1.574 2.946-1.574 2.14 0 3.904 1.764 3.904 4.167v6.786zM3.91 8.24h3.33v-1.637c0-.986-.803-1.789-1.789-1.789-.986 0-1.789.803-1.789 1.789v1.637zM5.572 4.09c.986 0 1.789-.803 1.789-1.789s-.803-1.789-1.789-1.789-1.789.803-1.789 1.789 2.138 1.789 1.789z" clip-rule="evenodd" fill-rule="evenodd"></path>
+                    </svg>
+                </a>
+                <a href="#" class="bg-gray-800 p-4 rounded-full text-white hover:text-teal-400 transition-colors duration-300" aria-label="GitHub">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.11.82-.257.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.043-1.61-4.043-1.61-.542-1.372-1.328-1.739-1.328-1.739-1.088-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.809 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.221-.124-.3-.535-1.524.117-3.176 0 0 1-.322 3.3.992 1-.27 2.06-.405 3.12-.41.06 0 .12 0 .18 0 1.05-.005 2.12.13 3.12.41 2.3-1.314 3.3-.992 3.3-.992.652 1.652.24 2.875.118 3.176.77.84 1.235 1.912 1.235 3.221 0 4.609-2.805 5.626-5.474 5.925.43.37.81 1.096.81 2.21 0 1.605-.014 2.89-.014 3.284 0 .323.21.69.825.577 4.77-1.587 8.207-6.085 8.207-11.387C24 5.373 18.627 0 12 0z"></path>
+                    </svg>
+                </a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-6 text-center text-gray-400">
+        <div class="container mx-auto px-6">
+            <p>&copy; <span id="current-year"></span> Aadhikesava. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Set the current year in the footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
